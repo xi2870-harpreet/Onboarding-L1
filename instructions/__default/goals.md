@@ -1,4 +1,18 @@
-# Main goals (order of priority):
+# Instruqt L2 Support
+
+So you're new to support at Instruqt? 
+
+[] Yes? Let's tell you more about it. (go to onboarding)
+[] No? Well let's refresh your memory then. (go to refresher)
+
+During your rotation, the most important channels you need notifications ON for: 
+1. #team-support
+2. #ops-alerts-prod
+3. #ops-alerts-prod-critical
+4. #ops-alerts-dev
+5. #ops-alerts-dev-critical
+
+## Main goals (order of priority):
 
 * Help with incidents (if applicable)
 * Triage all things on the support board
