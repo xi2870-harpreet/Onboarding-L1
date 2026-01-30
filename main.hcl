@@ -25,9 +25,13 @@ resource "lab" "main" {
   content {
     chapter "__default" {
       title = "Default"
-      page "goals" {
-        title     = "Goals"
-        reference = resource.page.goals
+      page "introduction-to-support" {
+        title     = "Introduction to Support"
+        reference = resource.page.introduction-to-support
+      }
+      page "notifications" {
+        title     = "Notifications"
+        reference = resource.page.notifications
       }
     }
   }
