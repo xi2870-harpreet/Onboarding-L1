@@ -33,6 +33,14 @@ resource "lab" "main" {
         title     = "Notifications"
         reference = resource.page.notifications
       }
+      page "dealing-with-support-tickets" {
+        title     = "Dealing with support tickets"
+        reference = resource.page.dealing-with-support-tickets
+      }
+      page "goals-and-expectations-of-support" {
+        title     = "Goals and Expectations of Support"
+        reference = resource.page.goals-and-expectations-of-support
+      }
     }
   }
 }

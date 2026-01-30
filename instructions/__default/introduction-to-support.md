@@ -8,11 +8,12 @@ Are you new to support at Instruqt?
 The topics this lab will cover which is important for support are: 
 1. The goals and expectations during your support rotation
 2. Channels and notifications to monitor
-3. The ticketing process
+3. The ticketing process through Unthread
+4. Interactive debugging
 
 
 
-We use Unthread as our tool to create customer issues as well as our tool for communicating with customers. This process is outlined in more detail in the below video. 
+
 
 
 
