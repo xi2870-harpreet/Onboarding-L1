@@ -24,3 +24,7 @@ Our customer success team
 
 ### GTM:
 Our go-to-market team, which consists primarily of our product and marketing team, but also our sales team.
+
+TODO: 
+1. Quiz
+2. Interactive debugging with check scripts
