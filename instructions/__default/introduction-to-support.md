@@ -11,22 +11,16 @@ The topics this lab will cover which is important for support are:
 3. The ticketing process through Unthread
 4. Interactive debugging
 
+Some key concepts: 
 
+### L1: 
+L1 or Level 1 support is our Xebia support team primarily based in India. They are the first line of response to customer queries on a 24/5 basis and generally have a good understanding of our product. Their [shift roster](https://docs.google.com/spreadsheets/d/1WOgMSs5NgFMm5O-qxPBFUsAv7rQI49c8bp0Sf1Sohwc/edit?gid=1449381813#gid=1449381813) can be seen in the bookmarks of #team-support support channel.
 
+### L2: 
+L2 or Level 2 support is our Instruqt based engineering team. The engineers [rotate on a weekly basis](https://docs.google.com/spreadsheets/d/1WOgMSs5NgFMm5O-qxPBFUsAv7rQI49c8bp0Sf1Sohwc/edit?gid=1449381813#gid=1449381813) and the links to the rotation can be found in the bookmarks of the #team-support slack channel. 
 
+### CS: 
+Our customer success team
 
-
-
-
-## Main goals (order of priority):
-
-* Help with incidents (if applicable)
-* Triage all things on the support board
-* Maintenance/clean up/low hanging fruit items
-* If (and only if) the support board is clear and nothing else to do → Product work.
-
-More info on notion
-
-🤝 It is generally accepted that the people on support have support as their primary task.
-💭 "I am on support this week, I will come back to your question next week" is a valid statement
-📝 If you are estimating work, make sure to include the idea of support week in your estimations. People like elapsed time more than "effort time"
+### GTM:
+Our go-to-market team, which consists primarily of our product and marketing team, but also our sales team.

@@ -14,6 +14,17 @@
 > [!IMPORTANT]
 > Please always add the relevant tags to an Unthread issue that identifies what the source of the issue was. We're trying to write descriptions for all the AI generated tags, but the manually created ones can be found in the [Tags](https://instruqt.unthread.io/dashboard/tags) section of unthread. Please add descriptions to any tags where you don't see one and you feel equipped to give it an appriopriate description. 
 
+**The support workflow consists of four main workflows, namely:**
+1. L1 Workflow
+2. L2 Workflow
+3. Product Workflow
+4. CS Workflow
+
+> [!NOTE]
+> When working through the workflow process relevant to your competency (L1/L2/Product/CS), you own the communication during that workflow. Example: if you're L2 and in the L2 workflow process, you own the communication. 
+When navigating out of the workflow dedicated to your competency, until a member from another team has acknowledge your escalation, you still own the communication. 
+
+
 ###  L1 Support
 You can find the workflow for the L1 support process linked [here](https://miro.com/app/board/uXjVJlooogA=/?moveToWidget=3458764649699461535&cot=14). 
 
