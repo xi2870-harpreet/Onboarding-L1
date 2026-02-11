@@ -2,6 +2,8 @@
 
  We use [Unthread](https://https://instruqt.unthread.io/dashboard/inbox/me) as our tool to create and handle customer issues. This is also our tool for communicating with customers as unthread has a slack integration that allows you to engage in discussion with a customer without the need to be in their slack channel. 
  
+  <iframe src="https://drive.google.com/drive/folders/1YzBx02ykXuphiC9pRDDpo1Hxq3zuPrcF/preview" width="640" height="480"></iframe>
+ 
  By default, when navigating to your inbox in Unthread, it will have you as the assignee. 
  
 ![unthread inbox.gif](/assets/unthread%20inbox.gif)
