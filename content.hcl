@@ -18,3 +18,8 @@ resource "page" "goals-and-expectations-of-support" {
   title = "Goals and Expectations of Support"
   file  = "instructions/__default/goals-and-expectations-of-support.md"
 }
+
+resource "page" "observability" {
+  title = "Observability"
+  file  = "instructions/__default/observability.md"
+}

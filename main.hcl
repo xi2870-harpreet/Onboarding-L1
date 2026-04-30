@@ -41,6 +41,10 @@ resource "lab" "main" {
         title     = "Goals and Expectations of Support"
         reference = resource.page.goals-and-expectations-of-support
       }
+      page "observability" {
+        title     = "Observability"
+        reference = resource.page.observability
+      }
     }
   }
 }
