@@ -33,6 +33,10 @@ resource "lab" "main" {
         title     = "Notifications"
         reference = resource.page.notifications
       }
+      page "observability" {
+        title     = "Observability"
+        reference = resource.page.observability
+      }
       page "dealing-with-support-tickets" {
         title     = "Dealing with support tickets"
         reference = resource.page.dealing-with-support-tickets
@@ -40,10 +44,6 @@ resource "lab" "main" {
       page "goals-and-expectations-of-support" {
         title     = "Goals and Expectations of Support"
         reference = resource.page.goals-and-expectations-of-support
-      }
-      page "observability" {
-        title     = "Observability"
-        reference = resource.page.observability
       }
     }
   }
